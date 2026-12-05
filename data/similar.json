@@ -1,0 +1,652 @@
+{
+ "2024-01": [
+  {
+   "a": "B",
+   "c": [
+    "$3.1\\,\\text{m}$",
+    "$6.3\\,\\text{m}$",
+    "$7.8\\,\\text{m}$",
+    "$12.5\\,\\text{m}$",
+    "There is not enough information to decide."
+   ],
+   "q": "A ball is thrown straight up. It passes a window ledge at height $h$ above the launch point $0.5\\,\\text{s}$ after launch on the way up, and passes the same ledge again $2.5\\,\\text{s}$ after launch on the way down. Take $g = 10\\,\\text{m/s}^2$. What is $h$?",
+   "s": "The two times solve $\\tfrac12 g t^2 - v_0 t + h = 0$, so their product is $t_1 t_2 = 2h/g$. Thus $h = g t_1 t_2/2 = 10(0.5)(2.5)/2 \\approx 6.3\\,\\text{m}$."
+  },
+  {
+   "a": "C",
+   "c": [
+    "$10\\,\\text{m/s}$",
+    "$15\\,\\text{m/s}$",
+    "$20\\,\\text{m/s}$",
+    "$30\\,\\text{m/s}$",
+    "$40\\,\\text{m/s}$"
+   ],
+   "q": "A stone is thrown straight up and is at the same height at $t = 1\\,\\text{s}$ and at $t = 3\\,\\text{s}$. Take $g = 10\\,\\text{m/s}^2$. What was its launch speed?",
+   "s": "By symmetry the top of the flight is halfway between the two times, at $t = 2\\,\\text{s}$. The vertical velocity is zero there, so $v_0 = g t_{\\text{top}} = 20\\,\\text{m/s}$."
+  }
+ ],
+ "2024-02": [
+  {
+   "a": "B",
+   "c": [
+    "$1.4\\,\\text{rad/s}$",
+    "$2.0\\,\\text{rad/s}$",
+    "$2.8\\,\\text{rad/s}$",
+    "$4.0\\,\\text{rad/s}$",
+    "$6.3\\,\\text{rad/s}$"
+   ],
+   "q": "An amusement park ride is a circular room spinning about its vertical axis. A rider leans against the frictionless outer wall, which is angled back at $45^\\circ$ from the vertical, so that the rider's center of mass is $2.5\\,\\text{m}$ from the axis. Take $g = 10\\,\\text{m/s}^2$. At what angular velocity do the rider's feet first lift off the floor?",
+   "s": "At lift-off only gravity and the wall's normal force act. The normal force must supply both $mg$ vertically and $m\\omega^2 R$ horizontally, so $\\tan\\theta = g/(\\omega^2 R)$. With $\\tan 45^\\circ = 1$: $\\omega = \\sqrt{g/R} = \\sqrt{10/2.5} = 2.0\\,\\text{rad/s}$."
+  },
+  {
+   "a": "B",
+   "c": [
+    "$\\omega_0/2$",
+    "$\\omega_0/\\sqrt2$",
+    "$\\omega_0$",
+    "$\\sqrt2\\,\\omega_0$",
+    "$2\\omega_0$"
+   ],
+   "q": "In the spinning room of the previous kind (frictionless wall angled back by a fixed angle $\\theta$ from vertical), the rider's feet lift off at angular velocity $\\omega_0$ when the rider is a distance $R$ from the axis. If the room were rebuilt so the rider sits at distance $2R$, with the same wall angle, the lift-off angular velocity would be",
+   "s": "Lift-off requires $\\tan\\theta = g/(\\omega^2 R)$, so $\\omega \\propto 1/\\sqrt{R}$. Doubling $R$ divides $\\omega$ by $\\sqrt2$."
+  }
+ ],
+ "2024-03": [
+  {
+   "a": "C",
+   "c": [
+    "All rods are in compression.",
+    "The vertical rod is in tension; all other rods are in compression.",
+    "The vertical rod carries no force; the diagonals are in compression; the horizontal rods are in tension.",
+    "The vertical rod carries no force; the diagonals are in tension; the horizontal rods are in compression.",
+    "The vertical rod is in compression; the diagonals are in compression; the horizontal rods are in tension."
+   ],
+   "q": "A bridge is made of five thin rods rigidly joined at four vertices: a top vertex $A$, a middle-bottom vertex $C$ directly below $A$, and end vertices $B$ and $D$ resting on frictionless supports (vertical normal forces only). Rods: $AB$, $AD$ (diagonals), $AC$ (vertical), $BC$, $CD$ (horizontal). A person now stands on top, pushing down at vertex $A$. Which is true?",
+   "s": "At $C$ the only rod with a vertical component is $AC$ and there is no load at $C$, so $AC$ carries no force. At $A$ the downward load must be held up by the diagonals, which push up on $A$: compression. A compressed diagonal pushes $B$ down and outward, so rod $BC$ must pull $B$ inward: tension."
+  },
+  {
+   "a": "A",
+   "c": [
+    "Cable tension $2W$; rod in compression with force $\\sqrt3\\,W$.",
+    "Cable tension $2W$; rod in tension with force $\\sqrt3\\,W$.",
+    "Cable tension $\\sqrt3\\,W$; rod in compression with force $W$.",
+    "Cable tension $W/2$; rod in compression with force $W$.",
+    "Cable tension $2W$; the rod carries no force."
+   ],
+   "q": "A sign of weight $W$ hangs from the end of a horizontal massless rod that is hinged to a wall. The rod end is also held by a cable running back to the wall, making a $30^\\circ$ angle with the rod. Which is true?",
+   "s": "At the rod's end the cable's vertical component must equal $W$: $T\\sin30^\\circ = W$, so $T = 2W$. Its horizontal component $T\\cos30^\\circ = \\sqrt3\\,W$ pulls the end toward the wall, so the rod must push outward: compression of $\\sqrt3\\,W$."
+  }
+ ],
+ "2024-04": [
+  {
+   "a": "A",
+   "c": [
+    "A repeating series of concave-down parabolic arches that touch zero at each bounce",
+    "A repeating series of concave-up parabolas that touch zero at the top of each flight",
+    "A repeating triangle wave",
+    "A constant",
+    "A sine wave that never reaches zero"
+   ],
+   "q": "A ball is thrown straight up from the ground and bounces perfectly elastically, with negligible air resistance and instantaneous bounces. Which describes its gravitational potential energy as a function of time?",
+   "s": "Potential energy is proportional to height, $y = v_0 t - \\tfrac12 g t^2$, which is a concave-down parabola. Each elastic bounce restarts the same arch, and $U = 0$ at every bounce."
+  },
+  {
+   "a": "A",
+   "c": [
+    "A sawtooth: it decreases linearly from $+p_0$ to $-p_0$, then jumps back to $+p_0$ at each bounce",
+    "A sawtooth: it increases linearly, then jumps down at each bounce",
+    "A continuous triangle wave",
+    "A constant",
+    "A repeating series of parabolic arches"
+   ],
+   "q": "For the same perfectly bouncing ball, which describes its vertical momentum (upward positive) as a function of time?",
+   "s": "In flight the only force is gravity, so $dp/dt = -mg$: momentum falls linearly from $+mv_0$ to $-mv_0$. The instantaneous bounce reverses it, a jump back to $+mv_0$."
+  }
+ ],
+ "2024-05": [
+  {
+   "a": "C",
+   "c": [
+    "$mg$",
+    "$5mg/4$",
+    "$3mg/2$",
+    "$7mg/4$",
+    "$2mg$"
+   ],
+   "q": "An inclined plane of mass $m$ with angle $45^\\circ$ sits on a scale. A block of mass $m$ slides down its frictionless surface. What does the scale read while the block slides?",
+   "s": "The block pushes on the incline with normal force $mg\\cos\\theta$, whose vertical part is $mg\\cos^2\\theta = mg/2$. Adding the incline's own weight gives $3mg/2$."
+  },
+  {
+   "a": "B",
+   "c": [
+    "$mg/4$",
+    "$\\sqrt3\\,mg/4$",
+    "$mg/2$",
+    "$\\sqrt3\\,mg/2$",
+    "$mg$"
+   ],
+   "q": "A massless $30^\\circ$ incline is fixed to a scale, and a block of mass $m$ slides down its frictionless surface. What horizontal force must the scale (or floor) exert on the incline to keep it from sliding?",
+   "s": "The block's normal force on the incline is $mg\\cos\\theta$, with horizontal component $mg\\cos\\theta\\sin\\theta = mg(\\sqrt3/2)(1/2) = \\sqrt3\\,mg/4$. That must be balanced."
+  }
+ ],
+ "2024-06": [
+  {
+   "a": "C",
+   "c": [
+    "Uniform across the range of motion",
+    "Peaked at the center",
+    "Highest near both turning points, lowest (but nonzero) at the center",
+    "Zero at the center",
+    "Triangular, peaked at the center"
+   ],
+   "q": "A mass on a spring oscillates with small amplitude. A camera takes photos at many random times. Which best describes the histogram of the mass's position in the photos?",
+   "s": "The chance of finding the mass somewhere is proportional to the time it spends there, which is inversely proportional to its speed. It is slowest at the turning points and fastest at the center."
+  },
+  {
+   "a": "C",
+   "c": [
+    "Equally likely at any height",
+    "Near the floor",
+    "Near the top of its motion",
+    "At height $H/2$",
+    "Equally likely near the floor and near the top, least likely in between"
+   ],
+   "q": "A ball bounces elastically straight up and down between the floor and a maximum height $H$. Photos are taken at random times. Where is the ball most likely to be found?",
+   "s": "Time spent at height $y$ is proportional to $1/v$, and $v = \\sqrt{2g(H-y)}$, which goes to zero only at the top. The ball moves fastest near the floor, so it is found there least often."
+  }
+ ],
+ "2024-07": [
+  {
+   "a": "C",
+   "c": [
+    "A straight line through the origin",
+    "A concave-up parabola, $v \\propto x^2$",
+    "$v \\propto \\sqrt{x}$: it rises steeply at first, then flattens",
+    "An exponential",
+    "A horizontal line"
+   ],
+   "q": "A particle starts from rest and accelerates uniformly in a straight line. Which describes the graph of its velocity $v$ versus distance traveled $x$?",
+   "s": "With uniform acceleration, $v^2 = 2ax$, so $v = \\sqrt{2ax}$. This starts with a vertical slope at $x = 0$ and flattens out."
+  },
+  {
+   "a": "C",
+   "c": [
+    "Along a straight line with finite slope",
+    "Tangentially, with zero slope",
+    "With a vertical slope (infinitely steep)",
+    "It never reaches zero",
+    "With a sudden jump"
+   ],
+   "q": "An object moving in a straight line decelerates uniformly until it stops at position $x_s$. On a graph of velocity versus position, how does the curve reach $v = 0$ at $x_s$?",
+   "s": "Working backward from the stop, $v^2 = 2a(x_s - x)$, so $v = \\sqrt{2a(x_s-x)}$, whose slope diverges as $x \\to x_s$."
+  }
+ ],
+ "2024-08": [
+  {
+   "a": "B",
+   "c": [
+    "$v/2$",
+    "$v/\\sqrt3$",
+    "$v/\\sqrt2$",
+    "$\\sqrt3\\,v/2$",
+    "$v$"
+   ],
+   "q": "A rod of length $L$ slides down a frictionless wall, with its bottom on a frictionless floor. When the rod makes a $60^\\circ$ angle with the horizontal, its bottom moves with speed $v$. What is the speed of the rod's midpoint?",
+   "s": "With the bottom at $x = L\\cos\\theta$ and top at $y = L\\sin\\theta$, $x^2 + y^2 = L^2$ gives $v_{\\text{top}} = v\\,x/y = v\\cot60^\\circ = v/\\sqrt3$. The midpoint's velocity is the average: $\\tfrac12\\sqrt{v^2 + v^2/3} = v/\\sqrt3$."
+  },
+  {
+   "a": "D",
+   "c": [
+    "$v/\\sqrt3$",
+    "$v/2$",
+    "$v$",
+    "$\\sqrt3\\,v$",
+    "$2v$"
+   ],
+   "q": "The same rod is at $30^\\circ$ to the horizontal, with its bottom moving at speed $v$. What is the speed of the top of the rod?",
+   "s": "The rod's length is fixed, so $x\\dot x + y\\dot y = 0$ and $|\\dot y| = v\\,x/y = v\\cot30^\\circ = \\sqrt3\\,v$."
+  }
+ ],
+ "2024-09": [
+  {
+   "a": "C",
+   "c": [
+    "$50\\,\\text{m}$",
+    "$60\\,\\text{m}$",
+    "$70\\,\\text{m}$",
+    "$80\\,\\text{m}$",
+    "$100\\,\\text{m}$"
+   ],
+   "q": "A car's brakes stop it in $60\\,\\text{m}$ on dry road with $\\mu_k = 0.8$. Now the first $20\\,\\text{m}$ of road is wet with $\\mu_k = 0.4$ and the rest is dry. Starting from the same speed, what total distance does the car need to stop?",
+   "s": "Initial kinetic energy per mass: $\\mu g x = 0.8g(60) = 48g$. The wet stretch removes $0.4g(20) = 8g$, leaving $40g$, which the dry road removes in $40g/(0.8g) = 50\\,\\text{m}$. Total $70\\,\\text{m}$."
+  },
+  {
+   "a": "A",
+   "c": [
+    "$7.5\\,\\text{m}$",
+    "$10\\,\\text{m}$",
+    "$15\\,\\text{m}$",
+    "$20\\,\\text{m}$",
+    "$25\\,\\text{m}$"
+   ],
+   "q": "A sled stops in $30\\,\\text{m}$ on snow with $\\mu_k = 0.1$. Starting at the same speed, it instead first crosses a $10\\,\\text{m}$ patch of gravel with $\\mu_k = 0.4$, followed by snow. How far does it travel in total?",
+   "s": "Kinetic energy per mass is $0.1g(30) = 3g$. The whole gravel patch would remove $0.4g(10) = 4g > 3g$, so the sled stops on the gravel after $3g/(0.4g) = 7.5\\,\\text{m}$."
+  }
+ ],
+ "2024-10": [
+  {
+   "a": "B",
+   "c": [
+    "$\\dfrac{2k\\ell}{2k - m\\omega^2}$",
+    "$\\dfrac{4k\\ell}{2k - 3m\\omega^2}$",
+    "$\\dfrac{4k\\ell}{2k - m\\omega^2}$",
+    "$\\dfrac{6k\\ell}{3k - 2m\\omega^2}$",
+    "$\\dfrac{2k\\ell}{3k - m\\omega^2}$"
+   ],
+   "q": "A puck of mass $m$ on a frictionless turntable is tied to the center by two massless springs in series: first spring constant $k$ and relaxed length $\\ell$, then spring constant $2k$ and relaxed length $\\ell$. The turntable spins at angular velocity $\\omega$ and the puck moves in a circle. What is its radius $r$?",
+   "s": "Both springs carry the tension $T = m\\omega^2 r$, so the total length is $r = 2\\ell + T/k + T/(2k) = 2\\ell + \\tfrac{3m\\omega^2 r}{2k}$. Solving, $r = \\dfrac{4k\\ell}{2k - 3m\\omega^2}$."
+  },
+  {
+   "a": "C",
+   "c": [
+    "$\\sqrt{k/m}$",
+    "$\\sqrt{3k/2m}$",
+    "$\\sqrt{2k/m}$",
+    "$\\sqrt{3k/m}$",
+    "It never reaches the outer wall."
+   ],
+   "q": "A block of mass $m$ sits in a frictionless box of length $3\\ell$, held by a spring (constant $k$, relaxed length $\\ell$) to the inner wall and a spring (constant $2k$, relaxed length $2\\ell$) to the outer wall. The box rotates about its inner wall at angular velocity $\\omega$. At what $\\omega$ is the block pushed all the way to the outer wall?",
+   "s": "At radius $r$ both springs push or pull inward with total force $3k(r-\\ell)$, so $m\\omega^2 r = 3k(r-\\ell)$ and $r = 3k\\ell/(3k - m\\omega^2)$. Setting $r = 3\\ell$ gives $m\\omega^2 = 2k$."
+  }
+ ],
+ "2024-11": [
+  {
+   "a": "C",
+   "c": [
+    "$160\\,\\text{N}$",
+    "$310\\,\\text{N}$",
+    "$630\\,\\text{N}$",
+    "$1300\\,\\text{N}$",
+    "$2500\\,\\text{N}$"
+   ],
+   "q": "A suction cup of radius $5\\,\\text{cm}$ is pressed against a smooth wall, leaving an inside pressure of $2\\times10^4\\,\\text{Pa}$. The outside air pressure is $10^5\\,\\text{Pa}$. About what force pulling straight out will remove it?",
+   "s": "The net pressure force is $\\pi r^2\\,\\Delta P = \\pi(0.05)^2(8\\times10^4) \\approx 630\\,\\text{N}$."
+  },
+  {
+   "a": "B",
+   "c": [
+    "$1600\\,\\text{N}$",
+    "$3100\\,\\text{N}$",
+    "$6300\\,\\text{N}$",
+    "$12{,}600\\,\\text{N}$",
+    "$25{,}000\\,\\text{N}$"
+   ],
+   "q": "Two hemispherical shells of radius $20\\,\\text{cm}$ form an airtight sphere. At sea level the air inside is pumped down to one quarter of atmospheric pressure, then the sphere is carried to an altitude where the outside pressure is half its sea-level value of $10^5\\,\\text{Pa}$. What force applied outward to each hemisphere pulls them apart?",
+   "s": "The pressure difference is $(0.5 - 0.25)\\times10^5 = 2.5\\times10^4\\,\\text{Pa}$, acting on the cross-section $\\pi r^2$: $F = \\pi(0.2)^2(2.5\\times10^4) \\approx 3100\\,\\text{N}$."
+  }
+ ],
+ "2024-12": [
+  {
+   "a": "C",
+   "c": [
+    "$GMm/2d$",
+    "$GMm/\\sqrt2\\,d$",
+    "$GMm/d$",
+    "$2GMm/d$",
+    "$3GMm/d$"
+   ],
+   "q": "A probe of mass $m$ sits at the origin. An asteroid of mass $M$ is at $(d, 0)$ and one of mass $2M$ is at $(-d, 0)$. What is the magnitude of the gravitational torque on the probe about the point $(0, d)$?",
+   "s": "The net force is $2GMm/d^2 - GMm/d^2 = GMm/d^2$, pointing in the $-x$ direction. Its line of action is the $x$-axis, a perpendicular distance $d$ from $(0, d)$, so $\\tau = GMm/d$."
+  },
+  {
+   "a": "D",
+   "c": [
+    "$0$",
+    "$GMm/d$",
+    "$\\sqrt2\\,GMm/d$",
+    "$2GMm/d$",
+    "$4GMm/d$"
+   ],
+   "q": "A probe of mass $m$ sits at the origin. An asteroid of mass $3M$ is at $(d, 0)$ and one of mass $M$ is at $(0, d)$. What is the magnitude of the gravitational torque on the probe about the point $(d, d)$?",
+   "s": "The forces are $3GMm/d^2$ along $+x$ and $GMm/d^2$ along $+y$, acting at $\\vec r = (-d,-d)$ from the pivot. $\\tau_z = r_xF_y - r_yF_x = -GMm/d + 3GMm/d = 2GMm/d$."
+  }
+ ],
+ "2024-13": [
+  {
+   "a": "B",
+   "c": [
+    "$T = mg$ for all $M$",
+    "$T$ rises from $0$ and approaches $mg$",
+    "$T$ rises from $mg/2$ to $mg$",
+    "$T$ falls from $mg$ to $mg/2$",
+    "$T$ grows without bound"
+   ],
+   "q": "A block of mass $M$ on a frictionless horizontal table is tied by a string over a pulley to a hanging block of mass $m$. Keeping $m$ fixed, how does the string tension $T$ depend on $M$ as $M$ goes from $0$ to $\\infty$?",
+   "s": "$T = \\dfrac{Mm}{M+m}g$. Check limits: $M \\to 0$ gives a free-falling hanging block and $T = 0$; $M \\to \\infty$ holds the hanging block still, so $T \\to mg$."
+  },
+  {
+   "a": "A",
+   "c": [
+    "$T$ rises from $0$ and approaches $2mg$",
+    "$T$ rises from $0$ and approaches $mg$",
+    "$T$ peaks at $mg$ when $M = m$, then falls",
+    "$T = mg$ for all $M$",
+    "$T$ grows without bound"
+   ],
+   "q": "An Atwood machine has masses $m$ and $M$ hanging on either side of an ideal pulley. Keeping $m$ fixed, how does the tension $T$ depend on $M$ as $M$ goes from $0$ to $\\infty$?",
+   "s": "$T = \\dfrac{2Mm}{M+m}g$. It is $0$ at $M = 0$, equals $mg$ at $M = m$, and approaches $2mg$ as $M \\to \\infty$, since then $m$ accelerates upward at $g$."
+  }
+ ],
+ "2024-14": [
+  {
+   "a": "B",
+   "c": [
+    "$0.15\\,\\text{m}$",
+    "$0.30\\,\\text{m}$",
+    "$0.45\\,\\text{m}$",
+    "$0.60\\,\\text{m}$",
+    "$0.90\\,\\text{m}$"
+   ],
+   "q": "A block of mass $m$ slides at $3\\,\\text{m/s}$ onto a frictionless curved ramp of mass $2m$ resting on a frictionless floor. Take $g = 10\\,\\text{m/s}^2$. How high up the ramp does the block rise?",
+   "s": "At the highest point the block moves with the ramp. Momentum gives a common speed $v/3$. Energy: $\\tfrac12mv^2 = \\tfrac12(3m)(v/3)^2 + mgh$, so $h = v^2/(3g) = 9/30 = 0.30\\,\\text{m}$."
+  },
+  {
+   "a": "C",
+   "c": [
+    "$45^\\circ$",
+    "$60^\\circ$",
+    "$76^\\circ$",
+    "$90^\\circ$",
+    "$120^\\circ$"
+   ],
+   "q": "A bead of mass $m$ slides frictionlessly on a vertical hoop of radius $20\\,\\text{cm}$ attached to a stand of mass $3m$ that slides frictionlessly on the floor. The bead starts at the bottom moving at $2\\,\\text{m/s}$ with the stand at rest. Take $g = 10\\,\\text{m/s}^2$. Through what angle has the bead moved along the hoop when it stops moving relative to the hoop?",
+   "s": "Horizontal momentum gives a common speed $v/4$. Energy: $\\tfrac12mv^2 - \\tfrac12(4m)(v/4)^2 = \\tfrac38mv^2 = mg\\Delta h$, so $\\Delta h = 0.15\\,\\text{m}$. Then $R(1-\\cos\\theta) = 0.15$ gives $\\cos\\theta = 1/4$, $\\theta \\approx 76^\\circ$."
+  }
+ ],
+ "2024-15": [
+  {
+   "a": "A",
+   "c": [
+    "$\\eta v/\\gamma$",
+    "$\\eta/(v\\gamma)$",
+    "$\\eta\\gamma/v$",
+    "$\\eta\\sqrt{v/\\gamma}$",
+    "$\\eta v^2/\\gamma$"
+   ],
+   "q": "Viscosity $\\eta$ is defined by $F = \\eta A v/d$. The capillary number is a dimensionless number proportional to $\\eta$ that compares viscous forces to surface tension $\\gamma$ (force per length) for a flow of speed $v$. Which could be its definition?",
+   "s": "$\\eta$ has units $\\text{kg}/(\\text{m s})$, so $\\eta v$ has units $\\text{kg/s}^2$, the same as $\\gamma$. Only $\\eta v/\\gamma$ is dimensionless."
+  },
+  {
+   "a": "B",
+   "c": [
+    "$\\rho v\\ell/\\gamma$",
+    "$\\rho v^2\\ell/\\gamma$",
+    "$\\rho v^2/(\\gamma\\ell)$",
+    "$\\rho v\\ell^2/\\gamma$",
+    "$\\rho^2v^2\\ell/\\gamma$"
+   ],
+   "q": "The Weber number is a dimensionless number proportional to fluid density $\\rho$ that compares inertia to surface tension $\\gamma$ (force per length) for a flow of speed $v$ and length scale $\\ell$. Which could be its definition?",
+   "s": "$\\rho v^2\\ell$ has units $(\\text{kg/m}^3)(\\text{m}^2/\\text{s}^2)(\\text{m}) = \\text{kg/s}^2$, the units of $\\gamma$. The others either aren't dimensionless or aren't linear in $\\rho$."
+  }
+ ],
+ "2024-16": [
+  {
+   "a": "C",
+   "c": [
+    "$D/6$",
+    "$D/\\sqrt6$",
+    "$D$",
+    "$\\sqrt6\\,D$",
+    "$6D$"
+   ],
+   "q": "A ball is released from rest at the top of a frictionless ramp of height $h$ and leaves it moving horizontally from a height $H$ above the floor. On Earth it lands a horizontal distance $D$ from the ramp's end. If the setup is moved to the Moon ($g/6$), how far away does it land?",
+   "s": "The launch speed is $\\sqrt{2gh}$ and the fall time is $\\sqrt{2H/g}$, so $D = 2\\sqrt{hH}$, independent of $g$. Dimensionally, no other quantity has units of seconds to cancel $g$'s."
+  },
+  {
+   "a": "E",
+   "c": [
+    "$R_E/6$",
+    "$R_E/\\sqrt6$",
+    "$R_E$",
+    "$\\sqrt6\\,R_E$",
+    "$6R_E$"
+   ],
+   "q": "A cannon fires shells at a fixed muzzle speed $v_0$, aimed for maximum range, which is $R_E$ on Earth. What is its maximum range on the Moon ($g/6$), ignoring air resistance?",
+   "s": "Here the given speed $v_0$ supplies seconds, so $g$ can appear: $R = v_0^2/g$, which grows by a factor of 6 when $g$ drops by 6."
+  }
+ ],
+ "2024-17": [
+  {
+   "a": "D",
+   "c": [
+    "$mg/3k$",
+    "$2mg/3k$",
+    "$mg/k$",
+    "$3mg/2k$",
+    "$3mg/k$"
+   ],
+   "q": "A block of mass $m$ hangs from two springs in series, with constants $k$ and $2k$. The block is replaced by one of mass $2m$. How far down does the block's equilibrium position move?",
+   "s": "The extra weight $mg$ stretches each spring by its own amount: $mg/k + mg/(2k) = 3mg/(2k)$."
+  },
+  {
+   "a": "A",
+   "c": [
+    "$mg/4k$",
+    "$mg/2k$",
+    "$mg/k$",
+    "$2mg/k$",
+    "$4mg/k$"
+   ],
+   "q": "A block of mass $m$ hangs from a massless pulley. One end of the rope under the pulley is tied to the ceiling; the other end goes up to a spring of constant $k$ fixed to the ceiling. The block is replaced by one of mass $2m$. How far does the block move between equilibria?",
+   "s": "Two rope segments hold the pulley, so the tension is half the weight and rises by $mg/2$. The spring stretches by $mg/(2k)$, which lets out that much rope, and the pulley drops by half of it: $mg/(4k)$."
+  }
+ ],
+ "2024-18": [
+  {
+   "a": "C",
+   "c": [
+    "$0.15\\sqrt{GM/R}$",
+    "$0.29\\sqrt{GM/R}$",
+    "$0.41\\sqrt{GM/R}$",
+    "$0.73\\sqrt{GM/R}$",
+    "$1.41\\sqrt{GM/R}$"
+   ],
+   "q": "A satellite is in a circular orbit of radius $R$ around a planet of mass $M$. It fires its engine briefly along its direction of motion. What is the minimum speed increase that lets it escape the planet?",
+   "s": "Orbit speed is $\\sqrt{GM/R}$; escape speed is $\\sqrt{2GM/R}$. The difference is $(\\sqrt2 - 1)\\sqrt{GM/R} \\approx 0.41\\sqrt{GM/R}$."
+  },
+  {
+   "a": "B",
+   "c": [
+    "$0.10\\sqrt{GM/R}$",
+    "$0.22\\sqrt{GM/R}$",
+    "$0.41\\sqrt{GM/R}$",
+    "$0.50\\sqrt{GM/R}$",
+    "$0.73\\sqrt{GM/R}$"
+   ],
+   "q": "A satellite in a circular orbit of radius $R$ fires its engine along its motion to enter an elliptical orbit whose farthest point is $3R$ from the planet's center. By how much did its speed increase?",
+   "s": "The semimajor axis is $a = 2R$. Vis-viva: $v^2 = GM(2/R - 1/a) = \\tfrac32\\,GM/R$, so $v = 1.22\\sqrt{GM/R}$. Subtracting the circular speed gives $0.22\\sqrt{GM/R}$."
+  }
+ ],
+ "2024-19": [
+  {
+   "a": "B",
+   "c": [
+    "$\\sqrt{g/4R}$",
+    "$\\sqrt{g/2R}$",
+    "$\\sqrt{g/R}$",
+    "$\\sqrt{2g/R}$",
+    "$\\sqrt{3g/2R}$"
+   ],
+   "q": "A thin hoop of mass $m$ and radius $R$ has a point mass $m$ attached to its rim. It hangs on a frictionless horizontal axle through its center. What is the angular frequency of small oscillations?",
+   "s": "$I = mR^2 + mR^2 = 2mR^2$. The restoring torque is $-mgR\\theta$, so $\\omega^2 = mgR/(2mR^2) = g/(2R)$."
+  },
+  {
+   "a": "C",
+   "c": [
+    "$\\sqrt{g/3R}$",
+    "$\\sqrt{g/2R}$",
+    "$\\sqrt{2g/3R}$",
+    "$\\sqrt{g/R}$",
+    "$\\sqrt{4g/3R}$"
+   ],
+   "q": "A uniform disk of mass $m$ and radius $R$ turns on a frictionless axle through its center. A point mass $m$ is fixed to the disk a distance $R/2$ below the center. What is the angular frequency of small oscillations?",
+   "s": "$I = \\tfrac12mR^2 + m(R/2)^2 = \\tfrac34mR^2$, and the torque is $-mg(R/2)\\theta$. So $\\omega^2 = (mgR/2)/(\\tfrac34mR^2) = 2g/(3R)$."
+  }
+ ],
+ "2024-20": [
+  {
+   "a": "B",
+   "c": [
+    "$2\\pi\\sqrt{m/4k}$",
+    "$2\\pi\\sqrt{m/2k}$",
+    "$2\\pi\\sqrt{m/k}$",
+    "$2\\pi\\sqrt{2m/k}$",
+    "$2\\pi\\sqrt{4m/k}$"
+   ],
+   "q": "Two blocks, each of mass $m$, are joined by a spring of constant $k$ on a frictionless table. The spring is compressed and released. What is the period of oscillation?",
+   "s": "By symmetry the center of the spring stays fixed, so each block sits on half a spring of constant $2k$. Equivalently, use the reduced mass $m/2$: $T = 2\\pi\\sqrt{m/2k}$."
+  },
+  {
+   "a": "B",
+   "c": [
+    "$2\\pi\\sqrt{m/k}$",
+    "$2\\pi\\sqrt{3m/2k}$",
+    "$2\\pi\\sqrt{2m/k}$",
+    "$2\\pi\\sqrt{m/2k}$",
+    "$2\\pi\\sqrt{3m/k}$"
+   ],
+   "q": "A uniform solid cylinder of mass $m$ rolls without slipping on a horizontal floor. Its axle is attached to a horizontal spring of constant $k$. What is the period of small oscillations?",
+   "s": "Kinetic energy is $\\tfrac12mv^2 + \\tfrac12(\\tfrac12mR^2)(v/R)^2 = \\tfrac12(\\tfrac32m)v^2$, so the effective mass is $3m/2$ and $T = 2\\pi\\sqrt{3m/2k}$."
+  }
+ ],
+ "2024-21": [
+  {
+   "a": "C",
+   "c": [
+    "$\\rho v^2/2$",
+    "$\\rho v^2$",
+    "$3\\rho v^2/2$",
+    "$2\\rho v^2$",
+    "$4\\rho v^2$"
+   ],
+   "q": "Water (density $\\rho$) flows steadily through a horizontal pipe that narrows from cross-section $A$ to $A/2$. The speed in the wide section is $v$. What is the pressure in the wide section minus the pressure in the narrow section?",
+   "s": "Continuity gives $2v$ in the narrow section. Bernoulli: $\\Delta P = \\tfrac12\\rho\\big((2v)^2 - v^2\\big) = \\tfrac32\\rho v^2$."
+  },
+  {
+   "a": "C",
+   "c": [
+    "$1$",
+    "$\\sqrt2$",
+    "$2$",
+    "$4$",
+    "$16$"
+   ],
+   "q": "Water is pushed out of a syringe through a narrow needle by a constant force $F$ on the plunger. The needle's area is much smaller than the plunger's. If the force is quadrupled, the speed of the water leaving the needle is multiplied by",
+   "s": "The pressure in the barrel is $F/A_1$ above atmospheric, and Bernoulli gives $F/A_1 \\approx \\tfrac12\\rho v'^2$. So $v' \\propto \\sqrt F$, which doubles."
+  }
+ ],
+ "2024-22": [
+  {
+   "a": "B",
+   "c": [
+    "$\\pi G\\sigma$",
+    "$2\\pi G\\sigma$",
+    "$4\\pi G\\sigma$",
+    "$8\\pi G\\sigma$",
+    "It depends on the distance from the sheet."
+   ],
+   "q": "A very large flat sheet has uniform mass per area $\\sigma$. What is the magnitude of the gravitational field a small distance above it?",
+   "s": "The field jumps by $4\\pi G\\sigma$ across any thin sheet. For an infinite plane, symmetry splits this equally: $2\\pi G\\sigma$ pointing toward the sheet on each side, independent of distance."
+  },
+  {
+   "a": "B",
+   "c": [
+    "$\\pi G\\sigma/2$",
+    "$\\pi G\\sigma$",
+    "$2\\pi G\\sigma$",
+    "$4\\pi G\\sigma$",
+    "$0$"
+   ],
+   "q": "A thin spherical shell of radius $R$ has mass per area $\\sigma$. What is the magnitude of its gravitational field at a distance $2R$ from its center?",
+   "s": "The mass is $M = 4\\pi R^2\\sigma$. Outside, the shell acts as a point mass: $g = GM/(2R)^2 = \\pi G\\sigma$."
+  }
+ ],
+ "2024-23": [
+  {
+   "a": "C",
+   "c": [
+    "$0.11\\,\\text{m}$",
+    "$0.21\\,\\text{m}$",
+    "$0.43\\,\\text{m}$",
+    "$0.85\\,\\text{m}$",
+    "There is not enough information to decide."
+   ],
+   "q": "A ping pong ball dropped on a stationary paddle from any height $h$ bounces back to $h/2$. A player keeps the ball bouncing steadily by moving the paddle so that it moves upward at $0.5\\,\\text{m/s}$ whenever the ball hits. Take $g = 9.8\\,\\text{m/s}^2$. To what height does the ball bounce?",
+   "s": "In the paddle's frame the speed is multiplied by $1/\\sqrt2$ in each bounce. For a steady bounce with speed $v$: $v - 0.5 = (v + 0.5)/\\sqrt2$, so $v = 2.91\\,\\text{m/s}$ and $h = v^2/2g = 0.43\\,\\text{m}$."
+  },
+  {
+   "a": "B",
+   "c": [
+    "$0.20\\,\\text{m}$",
+    "$0.46\\,\\text{m}$",
+    "$0.92\\,\\text{m}$",
+    "$1.8\\,\\text{m}$",
+    "There is not enough information to decide."
+   ],
+   "q": "A ball dropped on a stationary paddle from any height $h$ bounces back to $h/4$. A player keeps it bouncing steadily with the paddle moving upward at $1.0\\,\\text{m/s}$ at each hit. Take $g = 9.8\\,\\text{m/s}^2$. To what height does the ball bounce?",
+   "s": "Bouncing to $h/4$ means the relative speed halves. Steady state: $v - 1 = (v + 1)/2$, so $v = 3\\,\\text{m/s}$ and $h = 9/19.6 \\approx 0.46\\,\\text{m}$."
+  }
+ ],
+ "2024-24": [
+  {
+   "a": "C",
+   "c": [
+    "$1$",
+    "$\\sqrt2$",
+    "$2$",
+    "$4$",
+    "$16$"
+   ],
+   "q": "A sphere of radius $R$ and density $\\rho_s$ falls through a fluid of density $\\rho_f$ with drag force $F \\sim \\rho_f A v^2$. If the radius is quadrupled, by what factor does its terminal speed change?",
+   "s": "At terminal speed $\\rho_f R^2 v^2 \\sim \\rho_s R^3 g$, so $v \\sim \\sqrt{\\rho_s g R/\\rho_f} \\propto \\sqrt R$. Quadrupling $R$ doubles $v$."
+  },
+  {
+   "a": "B",
+   "c": [
+    "$\\sqrt{R/g}$",
+    "$\\sqrt{\\rho_s R/(\\rho_f g)}$",
+    "$(\\rho_s/\\rho_f)\\sqrt{R/g}$",
+    "$\\rho_s R/(\\rho_f g)$",
+    "$(\\rho_f/\\rho_s)\\sqrt{R/g}$"
+   ],
+   "q": "For the same falling sphere (radius $R$, density $\\rho_s$, fluid density $\\rho_f$, drag $\\sim \\rho_f A v^2$), roughly how long after release does it approach terminal speed?",
+   "s": "It accelerates at about $g$ until it nears terminal speed $v_t \\sim \\sqrt{\\rho_s g R/\\rho_f}$, which takes $t \\sim v_t/g = \\sqrt{\\rho_s R/(\\rho_f g)}$."
+  }
+ ],
+ "2024-25": [
+  {
+   "a": "B",
+   "c": [
+    "$g/9$",
+    "$g/3$",
+    "$g/2$",
+    "$2g/3$",
+    "$g$"
+   ],
+   "q": "A yo-yo is made of two uniform disks of total mass $m$ and radius $R$, joined by an axle of radius $r = R/2$ around which a thin string is wound. Holding the string's end fixed, the yo-yo is dropped. What is its downward acceleration?",
+   "s": "$a = g/(1 + I/(mr^2))$ with $I = \\tfrac12mR^2$ and $r = R/2$: $I/(mr^2) = 2$, so $a = g/3$."
+  },
+  {
+   "a": "B",
+   "c": [
+    "Its maximum speed during the fall",
+    "Zero",
+    "$\\sqrt{2gz}$, where $z$ is the distance fallen",
+    "Half its maximum speed",
+    "It cannot be determined."
+   ],
+   "q": "A yo-yo has a thick string wound many layers deep on a thin axle, so the radius at which the string leaves shrinks toward zero as it unwinds. The string's end is held fixed and the yo-yo falls without energy loss. What is the yo-yo's downward speed at the moment the string fully unwinds?",
+   "s": "The center moves at $v = \\omega r$. As $r \\to 0$ with $\\omega$ finite (energy is bounded), $v \\to 0$: all the energy ends up as spin. The yo-yo must therefore decelerate near the end."
+  }
+ ]
+}

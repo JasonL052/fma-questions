@@ -1,0 +1,102 @@
+{
+ "2024-01": {
+  "a": "B",
+  "t": "Kinematics"
+ },
+ "2024-02": {
+  "a": "A",
+  "t": "Circular motion"
+ },
+ "2024-03": {
+  "a": "D",
+  "t": "Statics & equilibrium"
+ },
+ "2024-04": {
+  "a": "D",
+  "t": "Work & energy"
+ },
+ "2024-05": {
+  "a": "C",
+  "t": "Newton's laws & forces"
+ },
+ "2024-06": {
+  "a": "C",
+  "t": "Oscillations"
+ },
+ "2024-07": {
+  "a": "C",
+  "t": "Kinematics"
+ },
+ "2024-08": {
+  "a": "B",
+  "t": "Rotation & rigid bodies"
+ },
+ "2024-09": {
+  "a": "C",
+  "t": "Work & energy"
+ },
+ "2024-10": {
+  "a": "D",
+  "t": "Circular motion"
+ },
+ "2024-11": {
+  "a": "A",
+  "t": "Fluids"
+ },
+ "2024-12": {
+  "a": "A",
+  "t": "Gravitation & orbits"
+ },
+ "2024-13": {
+  "a": "B",
+  "t": "Newton's laws & forces"
+ },
+ "2024-14": {
+  "a": "C",
+  "t": "Momentum & collisions"
+ },
+ "2024-15": {
+  "a": "E",
+  "t": "Dimensional analysis & scaling"
+ },
+ "2024-16": {
+  "a": "C",
+  "t": "Dimensional analysis & scaling"
+ },
+ "2024-17": {
+  "a": "E",
+  "t": "Statics & equilibrium"
+ },
+ "2024-18": {
+  "a": "B",
+  "t": "Gravitation & orbits"
+ },
+ "2024-19": {
+  "a": "A",
+  "t": "Oscillations"
+ },
+ "2024-20": {
+  "a": "B",
+  "t": "Oscillations"
+ },
+ "2024-21": {
+  "a": "D",
+  "t": "Fluids"
+ },
+ "2024-22": {
+  "a": "D",
+  "t": "Gravitation & orbits"
+ },
+ "2024-23": {
+  "a": "D",
+  "t": "Momentum & collisions"
+ },
+ "2024-24": {
+  "a": "B",
+  "t": "Dimensional analysis & scaling"
+ },
+ "2024-25": {
+  "a": "E",
+  "t": "Rotation & rigid bodies"
+ }
+}
